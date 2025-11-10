@@ -1,0 +1,159 @@
+@import url(https://db.onlinewebfonts.com/c/1c4c8cd628459c5bec9245ed02cceaf8?family=Typold+ExtraThin);
+@import url(https://db.onlinewebfonts.com/c/8c7067c27f5ed69bb51fdff5ba80ace1?family=Typold+Thin);
+@import url(https://db.onlinewebfonts.com/c/ef276aad8c240285e22039692dbebbc7?family=Typold+Light);
+@import url(https://db.onlinewebfonts.com/c/9df30e030fd0ab44944695fe78f02c70?family=Typold+Regular);
+@import url(https://db.onlinewebfonts.com/c/cba32049e94c871da0d2b6f168db463a?family=Typold+Medium);
+@import url(https://db.onlinewebfonts.com/c/b278357b118484919beefdd102f93772?family=Typold+Bold);
+@import url(https://db.onlinewebfonts.com/c/97e3f9e6c29236761e5fe771674607f4?family=Typold+ExtraBold);
+@import url(https://db.onlinewebfonts.com/c/60a80a270fd00e8d4aef24e9fff2b93b?family=Typold+Black);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+div {
+    box-sizing: border-box;
+}
+
+/* reset css */
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    font-weight: inherit;
+}
+
+html,
+body {
+    background-color: #000000 !important;
+    font-family: "Typold Bold";
+    font-display: swap;
+    line-height: var(--font-line-height-sm);
+    letter-spacing: var(--font-letter-spacing-sm);
+    color: var(--brand-grey-dark-3);
+    overflow: hidden;
+    /* position: fixed;
+    top: 0;
+    left: 0; */
+}
+
+div::-webkit-scrollbar {
+    display: none;
+}
+
+:root {
+    --app-height: 100vh;
+
+    --sidebar-width: clamp(100px, 80vw, 320px);
+    --main-area-drawer-height: 70vh;
+
+    --brand-pure-white: #ffffff;
+    --brand-grey-light-1: #f9f9f9;
+    --brand-grey-light-2: #f6f6f6;
+    --brand-grey-light-3: #efefef;
+    --brand-grey-light-4: #d9d9d9;
+    --brand-grey-dark-1: #adadad;
+    --brand-grey-dark-2: #979797;
+    /* --brand-grey-dark-3: #777777; */
+    --brand-grey-dark-3: #5f5f5f;
+    --brand-grey-dark-4: #262626;
+    --brand-black-1: #242424;
+    --brand-pure-black: #000000;
+    --brand-blue-1: #5170ff;
+    --brand-blue-2: #3a59e9;
+    --brand-blue-3: #5170ff;
+    --brand-red-1: #ff3131;
+
+    --font-size-2xs: clamp(0.55rem, 2.6vw, 0.6rem);
+    --font-size-xs: clamp(0.65rem, 3.1vw, 0.75rem);
+    --font-size-sm: clamp(0.75rem, 3.5vw, 0.8rem);
+    --font-size-base: clamp(0.85rem, 4vw, 0.9rem);
+    --font-size-md: clamp(0.95rem, 4.4vw, 1rem);
+    --font-size-lg: clamp(1rem, 5.3vw, 1.2rem);
+    --font-size-xl: clamp(1.2rem, 6.2vw, 1.2rem);
+    --font-size-2xl: clamp(1.4rem, 7.1vw, 1.6rem);
+    --font-size-3xl: clamp(1.6rem, 8vw, 1.8rem);
+
+    --font-size-h-2xs: clamp(0.95rem, 4.4vw, 1.2rem);
+    --font-size-h-xs: clamp(1rem, 5.3vw, 1.4rem);
+    --font-size-h-sm: clamp(1.2rem, 6.2vw, 1.6rem);
+    --font-size-h-base: clamp(1.4rem, 7.1vw, 1.8rem);
+    --font-size-h-md: clamp(1.6rem, 7.5vw, 1.8rem);
+    --font-size-h-lg: clamp(1.6rem, 8vw, 2rem);
+    --font-size-h-xl: clamp(1.8rem, 8.8vw, 2.2rem);
+    --font-size-h-2xl: clamp(2rem, 9.6vw, 2.4rem);
+    --font-size-h-3xl: clamp(2.2rem, 10.4vw, 2.6rem);
+
+    --font-weight-thin: 100;
+    --font-weight-extralight: 200;
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+
+    --font-line-height-3xs: 1;
+    --font-line-height-2xs: 1.125;
+    --font-line-height-xs: 1.25;
+    --font-line-height-sm: 1.375;
+    --font-line-height-base: 1.5;
+    --font-line-height-lg: 1.625;
+    --font-line-height-xl: 1.75;
+    --font-line-height-2xl: 2;
+    --font-line-height-3xl: 2.2;
+
+    --font-letter-spacing-2xs: -0.05em;
+    --font-letter-spacing-xs: -0.025em;
+    --font-letter-spacing-sm: -0.0125em;
+    --font-letter-spacing-base: 0em;
+    --font-letter-spacing-lg: 0.0125em;
+    --font-letter-spacing-xl: 0.025em;
+    --font-letter-spacing-2xl: 0.05em;
+    --font-letter-spacing-3xl: 0.1em;
+
+    --capw: 412px;
+
+    --spacing-3xs: min(0.8vw, calc(var(--capw) * 0.008));
+    /* 4px max at 500px */
+    --spacing-2xs: min(1.7vw, calc(var(--capw) * 0.017));
+    /* 8.5px */
+    --spacing-xs: min(2.6vw, calc(var(--capw) * 0.026));
+    /* 13px */
+    --spacing-sm: min(3.5vw, calc(var(--capw) * 0.035));
+    /* 17.5px */
+    --spacing-base: min(4.4vw, calc(var(--capw) * 0.044));
+    /* 22px */
+    --spacing-lg: min(5.3vw, calc(var(--capw) * 0.053));
+    /* 26.5px */
+    --spacing-xl: min(6.2vw, calc(var(--capw) * 0.062));
+    /* 31px */
+    --spacing-2xl: min(7.1vw, calc(var(--capw) * 0.071));
+    /* 35.5px */
+    --spacing-3xl: min(8vw, calc(var(--capw) * 0.08));
+    /* 40px */
+
+    --radius-3xs: 0.1rem;
+    --radius-2xs: 0.2rem;
+    --radius-xs: 0.3rem;
+    --radius-sm: 0.4rem;
+    --radius-base: 0.5rem;
+    --radius-lg: 0.6rem;
+    --radius-xl: 0.7rem;
+    --radius-2xl: 0.8rem;
+    --radius-3xl: 0.9rem;
+    --radius-full: 50%;
+    --radius-none: 0;
+}
